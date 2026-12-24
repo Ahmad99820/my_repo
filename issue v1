@@ -1,0 +1,8 @@
+SNO,Identified Issues.,observation.
+1,Initial disbursement is duplicated in the name of additional disbursements and also actual additional disbursements are repeatedly made added to the amortization schedule.,965ASHF00030201
+2,"In case of askari personal finance where early repayments was made, the allocation of these payment was not reflecting the historical pattern of settlement. this payment received in access to the amount due shall be settled on first in first out method. ",011AKPF00005453
+3,In case askari personal finance of shortfall of expected principal payment was observed against the total outstanding principal.,011AKPF00005453
+4,Expected payment is reduced by the amount of early repayment of principal.,015AKTF00014554
+5,"Multiple markup payment appearing on a same date are not added together and instead online the maximum amount is picked up, furthermore GT profits are also not clubbed in the relevant markup payments.","006TERF00007885, and 708DTRF00005015"
+6,Partial payment of markup is missing.,120AKTF00017069
+7,Payments made after the FIC_MIS_DATE are considered. (e.g. principal payment settled on 1st Nov on 31st Oct FIC_MIS_DATE is taken in the settlement),026AKPF00002146
